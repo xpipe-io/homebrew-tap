@@ -1,10 +1,10 @@
 cask "xpipe-ptb" do
   arch arm: "arm64", intel: "x86_64"
-  version "25.3-3"
+  version "25.4-1"
   desc "Your entire server infrastructure at your fingertips"
   homepage "https://xpipe.io"
   url "https://github.com/xpipe-io/xpipe-ptb/releases/download/#{version}/xpipe-installer-macos-#{arch}.pkg"
-  sha256 arm: "6db6f0c8526334789759c7177727cc5377144b9e1d67d4a165a60303d3e7d184", intel: ""
+  sha256 arm: "30a6f9c32dfc9d444d65238441e121cfafa89ee37fe86c82cf70c9d093dc0144", intel: ""
   name "XPipe PTB"
   auto_updates true
 
