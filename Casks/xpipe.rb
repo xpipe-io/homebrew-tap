@@ -1,10 +1,10 @@
 cask "xpipe" do
   arch arm: "arm64", intel: "x86_64"
-  version "25.5"
+  version "25.6"
   desc "Your entire server infrastructure at your fingertips"
   homepage "https://xpipe.io"
   url "https://github.com/xpipe-io/xpipe/releases/download/#{version}/xpipe-installer-macos-#{arch}.pkg"
-  sha256 arm: "b720ab1ea8c9d3fd6b6fe85017cb9018b31802a8dfe1fac315215816abacfa80", intel: "8b877607baa44b2a1e8e73690ba0a535e770188d2c5e6663b0358a445ac246c2"
+  sha256 arm: "48082e679d5e0d06ae8903b901614b14d91fc25c9354ee368c7eb1fe1e79a7fc", intel: "17012f9f47b8a0d78a18756beb4511ba526f2e18500a72cd94daa0f6fe927e83"
   name "XPipe"
   auto_updates true
 
